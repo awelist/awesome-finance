@@ -102,6 +102,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [XBRL](https://www.xbrl.org/) – Standard for digital financial reporting.
 - [QuickBooks](https://quickbooks.intuit.com/) – Accounting software for businesses.
 - [FreshBooks](https://www.freshbooks.com/) – Cloud accounting for small businesses.
+- [Bank Statement Format Spec](https://github.com/lerenhuan-hash/bank-statement-format-spec) – Open-source specification, validation rules, and parsers for OFX/QBO, SWIFT MT940, DATEV, Xero CSV, and bank-statement balance reconciliation.
 
 ## Financial Data & APIs
 
