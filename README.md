@@ -55,6 +55,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [NerdWallet](https://www.nerdwallet.com/) – Consumer finance advice and comparisons.
 - [Bogleheads](https://www.bogleheads.org/) – Community and resources for long-term investing.
 - [Personal Capital](https://www.empower.com/) – Net worth tracking and retirement planning tools.
+- [Abacvia](https://abacvia.com/) – 29 free personal finance calculators (budgeting, debt payoff, FIRE, LP optimizers, portfolio rebalancing), local-first expense tracker, and editable XLSX templates with documented formulas and official sources.
 
 ## Corporate Finance
 
