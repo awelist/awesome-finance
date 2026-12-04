@@ -102,6 +102,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [XBRL](https://www.xbrl.org/) – Standard for digital financial reporting.
 - [QuickBooks](https://quickbooks.intuit.com/) – Accounting software for businesses.
 - [FreshBooks](https://www.freshbooks.com/) – Cloud accounting for small businesses.
+- [asc842-ifrs16-lease-cli](https://github.com/hanzili/asc842-ifrs16-lease-cli) - Zero-dependency offline MIT Node.js CLI and library for FASB ASC 842 and IFRS 16 lease amortization, classification, footnote disclosures, and balanced journal entries.
 
 ## Financial Data & APIs
 
