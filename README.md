@@ -108,6 +108,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Adanos](https://api.adanos.org/docs) – Market sentiment API for stocks and crypto, using Reddit, X / FinTwit, financial news, and Polymarket signals.
 - [Eulerpool](https://eulerpool.com/financial-data-api) – Financial data API for stocks, ETFs, crypto, forex, bonds, and macroeconomic datasets.
 - [Firecrawl Alexandria](https://alexandria.firecrawl.dev/categories/finance?utm_source=awesome-finance&utm_medium=integration) – Catalog of finance data providers, including SEC EDGAR filings and XBRL facts, EODHD fundamentals, and stock, crypto, and FX prices, all behind one Firecrawl API key.
+- [FinHot](https://finhot.wangdada8208.xyz/en/agent) – Free bilingual financial news, hot-topic, and market-intelligence API with REST, RSS, and MCP endpoints.
 - [Yahoo Finance](https://finance.yahoo.com/) – Market data, quotes, and financial news.
 - [Alpha Vantage](https://www.alphavantage.co/) – Free APIs for stock, forex, and crypto data.
 - [Quandl / Nasdaq Data Link](https://data.nasdaq.com/) – Financial and economic datasets.
