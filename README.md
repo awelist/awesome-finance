@@ -55,6 +55,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [NerdWallet](https://www.nerdwallet.com/) – Consumer finance advice and comparisons.
 - [Bogleheads](https://www.bogleheads.org/) – Community and resources for long-term investing.
 - [Personal Capital](https://www.empower.com/) – Net worth tracking and retirement planning tools.
+- [Cálculo de Finiquito](https://calculodefiniquito.com.mx/) – Free severance & finiquito calculator for Mexico (LFT 2026): aguinaldo, vacaciones, prima de antigüedad, indemnización and ISR with the official 2026 tables.
 
 ## Corporate Finance
 
