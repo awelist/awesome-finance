@@ -105,6 +105,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 ## Financial Data & APIs
 
+- [Chief Index](https://chiefindex.com/research) - Open SEC-sourced database of 9,079 active public companies and 37,784 CEO tenures (2003 to 2026), with Form 4 insider activity, 13F superinvestor holdings, and a CC BY 4.0 open panel.
 - [Adanos](https://api.adanos.org/docs) – Market sentiment API for stocks and crypto, using Reddit, X / FinTwit, financial news, and Polymarket signals.
 - [Eulerpool](https://eulerpool.com/financial-data-api) – Financial data API for stocks, ETFs, crypto, forex, bonds, and macroeconomic datasets.
 - [Firecrawl Alexandria](https://alexandria.firecrawl.dev/categories/finance?utm_source=awesome-finance&utm_medium=integration) – Catalog of finance data providers, including SEC EDGAR filings and XBRL facts, EODHD fundamentals, and stock, crypto, and FX prices, all behind one Firecrawl API key.
