@@ -129,6 +129,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [FATF](https://www.fatf-gafi.org/) – Global anti-money laundering standards.
 - [KYC & AML Overview](https://www.investopedia.com/terms/k/knowyourclient.asp) – Customer due diligence frameworks.
 - [GDPR for Finance](https://gdpr.eu/) – Data protection requirements affecting financial institutions.
+- [Fraud, Risk & AML Interview Question Bank](https://github.com/EdmundZhang/aml-risk-interview-bank) – 909 de-duplicated interview questions for fraud, risk and AML roles, classified by seniority tier and domain, with the six patterns in the corpus. Open dataset (MIT / CC BY 4.0).
 
 ## Learning Resources
 
