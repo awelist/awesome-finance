@@ -113,6 +113,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Quandl / Nasdaq Data Link](https://data.nasdaq.com/) – Financial and economic datasets.
 - [IEX Cloud](https://iexcloud.io/) – Market data APIs for developers.
 - [FRED](https://fred.stlouisfed.org/) – Federal Reserve economic and financial data.
+- [FDIC Bank Health & Financials MCP](https://github.com/theluckystrike/fdic-bank-health-financials-mcp) – Open-source keyless MCP server for official U.S. FDIC BankFind institutional financials, capital ratios, deposits, and failed bank records.
 
 ## Modeling, Analytics & Tools
 
