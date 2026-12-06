@@ -102,6 +102,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [XBRL](https://www.xbrl.org/) – Standard for digital financial reporting.
 - [QuickBooks](https://quickbooks.intuit.com/) – Accounting software for businesses.
 - [FreshBooks](https://www.freshbooks.com/) – Cloud accounting for small businesses.
+- [Beleq E-Invoice Validator](https://beleq.jianlanzhiwei.com/validator/?lang=en) – Free, zero-retention online validator for EN 16931, ZUGFeRD, Factur-X, and XRechnung e-invoices using the official German KoSIT validator.
 
 ## Financial Data & APIs
 
