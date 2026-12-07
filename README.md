@@ -102,6 +102,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [XBRL](https://www.xbrl.org/) – Standard for digital financial reporting.
 - [QuickBooks](https://quickbooks.intuit.com/) – Accounting software for businesses.
 - [FreshBooks](https://www.freshbooks.com/) – Cloud accounting for small businesses.
+- [Thred](https://thredfi.com/) – AI agents that do the daily bookkeeping in Exact Online, Xero and Moneybird, with every action logged for review.
 
 ## Financial Data & APIs
 
