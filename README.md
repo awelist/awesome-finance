@@ -80,6 +80,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Square](https://squareup.com/) – Point-of-sale and payment processing tools.
 - [Plaid](https://plaid.com/) – API for connecting applications to financial accounts.
 - [Wise](https://wise.com/) – International money transfer and multi-currency accounts.
+- [IMBA Wallet](https://imbawallet.com/) – Multi-chain crypto wallet (USDT, TON, BTC) with prepaid virtual Visa/Mastercard cards, 150+ country travel eSIMs, and an open Ed25519 Agent Payments API & MCP server.
 
 ## Banking & Financial Infrastructure
 
