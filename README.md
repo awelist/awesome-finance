@@ -116,6 +116,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 ## Modeling, Analytics & Tools
 
+- [DeedArc Bridging Finance Quote](https://deedarc.com/quote/) – Estimate net proceeds, total borrowing costs, and potential repayment gaps for UK limited companies considering short-term property finance.
 - [Excel for Finance](https://support.microsoft.com/excel) – Core modeling tool for finance professionals.
 - [Python for Finance](https://www.python.org/) – Programming ecosystem for financial analysis.
 - [R Finance Packages](https://cran.r-project.org/web/views/Finance.html) – Statistical and financial modeling tools.
