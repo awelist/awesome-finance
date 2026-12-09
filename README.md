@@ -133,6 +133,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 ## Learning Resources
 
 ### Tutorials
+- [Cash Flow Lifestyle](https://cashflow.lifestyle/wiki/getting-started/) – A free browser-based exercise for practicing cash-flow, loan-payment, and investment decisions with fictional amounts.
 - [Khan Academy Finance](https://www.khanacademy.org/economics-finance-domain) – Introductory finance and investing lessons.
 - [CFA Program Curriculum](https://www.cfainstitute.org/programs/cfa/curriculum) – Comprehensive investment education.
 - [Coursera Finance Courses](https://www.coursera.org/browse/business/finance) – University-backed finance programs.
