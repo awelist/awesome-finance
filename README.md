@@ -55,6 +55,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [NerdWallet](https://www.nerdwallet.com/) – Consumer finance advice and comparisons.
 - [Bogleheads](https://www.bogleheads.org/) – Community and resources for long-term investing.
 - [Personal Capital](https://www.empower.com/) – Net worth tracking and retirement planning tools.
+- [SubCreep Check](https://subcreep-check.pulkitmagesh2021.chatgpt.site/) – Reviews recurring charges and possible duplicate payments in an exported bank or card statement.
 
 ## Corporate Finance
 
