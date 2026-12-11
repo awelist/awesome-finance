@@ -121,6 +121,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [R Finance Packages](https://cran.r-project.org/web/views/Finance.html) – Statistical and financial modeling tools.
 - [MATLAB Finance Toolbox](https://www.mathworks.com/products/finance.html) – Quantitative finance and risk modeling tools.
 - [Power BI](https://powerbi.microsoft.com/) – Financial dashboards and reporting.
+- [Structured Installment Sale Calculator](https://goldsteinco.net/calculator/) – Free calculator comparing a cash sale with an IRC Section 453 installment sale: year-one tax, after-tax proceeds and 5 to 30 year payout schedules.
 
 ## Regulation & Compliance
 
