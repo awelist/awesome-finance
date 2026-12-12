@@ -1,10 +1,13 @@
-# Awesome Finance [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awesomelistsio/awesome)
+# Awesome Finance [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists)
 
-[![DOI](https://zenodo.org/badge/1116259663.svg)](https://doi.org/10.5281/zenodo.19673343)  
-[![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) &nbsp; 
-[![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) &nbsp; 
-[![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) &nbsp; 
-[![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://paypal.me/brandonhimpfen)
+[![DOI](https://zenodo.org/badge/1116259663.svg)](https://doi.org/10.5281/zenodo.19673343) <br />
+[![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) 
+[![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) 
+[![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) 
+[![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) 
+[![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
+[![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) 
+[![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
 
 📌 This repository is archived with Zenodo and can be cited using the DOI above.
 
@@ -67,6 +70,8 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Backtrader](https://www.backtrader.com/) – Python framework for trading strategy development.
 - [PyPortfolioOpt](https://pyportfolioopt.readthedocs.io/) – Portfolio optimization library.
 - [QSTrader](https://github.com/mhallsmoore/qstrader) – Event-driven backtesting engine.
+- [LumiBot](https://github.com/Lumiwealth/lumibot) - Python framework for backtesting and live trading with the same strategy code.
+- [AlphaSift](https://github.com/ZhuLinsen/alphasift) - Open-source 7-market equity screening CLI, STDIO MCP server, and verifiable T+N paper track-record engine.
 
 ## Fintech & Payments
 
@@ -97,12 +102,13 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [XBRL](https://www.xbrl.org/) – Standard for digital financial reporting.
 - [QuickBooks](https://quickbooks.intuit.com/) – Accounting software for businesses.
 - [FreshBooks](https://www.freshbooks.com/) – Cloud accounting for small businesses.
-- [SmartBizCalc](https://www.smartbizcalc.com/) – 400+ free small business calculators covering payroll tax, break-even, S-corp savings, startup costs, business insurance, and contractor pricing.
+- [SmartBizCalc](https://www.smartbizcalc.com/) – 700+ free small-business calculators covering self-employment tax, payroll, 1099 vs W-2, break-even analysis, S-corp savings, startup costs, profit margin, and contractor bid pricing. No sign-up required.
 
 ## Financial Data & APIs
 
 - [Adanos](https://api.adanos.org/docs) – Market sentiment API for stocks and crypto, using Reddit, X / FinTwit, financial news, and Polymarket signals.
 - [Eulerpool](https://eulerpool.com/financial-data-api) – Financial data API for stocks, ETFs, crypto, forex, bonds, and macroeconomic datasets.
+- [Firecrawl Alexandria](https://alexandria.firecrawl.dev/categories/finance?utm_source=awesome-finance&utm_medium=integration) – Catalog of finance data providers, including SEC EDGAR filings and XBRL facts, EODHD fundamentals, and stock, crypto, and FX prices, all behind one Firecrawl API key.
 - [Yahoo Finance](https://finance.yahoo.com/) – Market data, quotes, and financial news.
 - [Alpha Vantage](https://www.alphavantage.co/) – Free APIs for stock, forex, and crypto data.
 - [Quandl / Nasdaq Data Link](https://data.nasdaq.com/) – Financial and economic datasets.
@@ -144,11 +150,11 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 ## Related Awesome Lists
 
-- [Awesome Economics](https://github.com/awesomelistsio/awesome-economics)
-- [Awesome Fintech](https://github.com/awesomelistsio/awesome-fintech)
-- [Awesome Data Science](https://github.com/awesomelistsio/awesome-data-science)
-- [Awesome APIs](https://github.com/awesomelistsio/awesome-apis)
-- [Awesome SaaS](https://github.com/awesomelistsio/awesome-saas)
+- [Awesome Economics](https://github.com/brandonhimpfen/awesome-economics)
+- [Awesome Fintech](https://github.com/brandonhimpfen/awesome-fintech)
+- [Awesome Data Science](https://github.com/brandonhimpfen/awesome-data-science)
+- [Awesome APIs](https://github.com/brandonhimpfen/awesome-apis)
+- [Awesome SaaS](https://github.com/brandonhimpfen/awesome-saas)
 
 ## Contribute
 
