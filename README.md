@@ -103,6 +103,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [XBRL](https://www.xbrl.org/) – Standard for digital financial reporting.
 - [QuickBooks](https://quickbooks.intuit.com/) – Accounting software for businesses.
 - [FreshBooks](https://www.freshbooks.com/) – Cloud accounting for small businesses.
+- [Bank Statement Reconciliation Kit](https://github.com/ijuaner/bank-statement-reconciliation-kit) – Zero-dependency MIT Node.js and Python CLI utilities for verifying bank CSV balances in integer cents, linting QuickBooks `.QBO` (OFX 1.02) files, and exporting to `.QBO`, Beancount, or Ledger.
 
 ## Financial Data & APIs
 
