@@ -103,6 +103,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [XBRL](https://www.xbrl.org/) – Standard for digital financial reporting.
 - [QuickBooks](https://quickbooks.intuit.com/) – Accounting software for businesses.
 - [FreshBooks](https://www.freshbooks.com/) – Cloud accounting for small businesses.
+- [CAMTrueUp](https://effe88.github.io/camtrueup/) – Offline commercial real estate NNN and CAM reconciliation engine converting QuickBooks Online, Xero, AppFolio, and Buildium GL CSVs into 62-formula Excel audit packs.
 
 ## Financial Data & APIs
 
