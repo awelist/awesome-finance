@@ -103,6 +103,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [XBRL](https://www.xbrl.org/) – Standard for digital financial reporting.
 - [QuickBooks](https://quickbooks.intuit.com/) – Accounting software for businesses.
 - [FreshBooks](https://www.freshbooks.com/) – Cloud accounting for small businesses.
+- [PayoutZero](https://effe88.github.io/payoutzero/) — Offline browser workbench converting Etsy, Shopify, Amazon, and Stripe payout CSVs into balanced QuickBooks Online / Xero journals and 1099-K Excel packs.
 
 ## Financial Data & APIs
 
