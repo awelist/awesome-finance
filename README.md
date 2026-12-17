@@ -142,6 +142,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Aswath Damodaran Valuation](https://pages.stern.nyu.edu/~adamodar/) – Valuation theory and datasets.
 - [Financial Modeling Guide](https://corporatefinanceinstitute.com/resources/financial-modeling/) – Practical modeling techniques.
 - [Behavioral Finance Overview](https://www.investopedia.com/terms/b/behavioralfinance.asp) – Psychology-driven finance concepts.
+- [SeriesExam](https://seriesexam.com/) – Independent FINRA SIE & Series 7/63/65/66 practice exam simulator (650 free questions, 1,100 total), regulatory study guides, and 5 interactive 2026 T+1 financial calculators.
 
 ### Courses
 - *Corporate Finance* – Capital budgeting, valuation, and financing.
