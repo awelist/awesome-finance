@@ -114,6 +114,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Quandl / Nasdaq Data Link](https://data.nasdaq.com/) – Financial and economic datasets.
 - [IEX Cloud](https://iexcloud.io/) – Market data APIs for developers.
 - [FRED](https://fred.stlouisfed.org/) – Federal Reserve economic and financial data.
+-  [Tokyo Condo Explorer](https://tokyo-condo-explorer.japandigitalworks.workers.dev/) - Free explorer for historical Tokyo condo transaction prices (MLIT open data), with ward-level median price summaries.
 
 ## Modeling, Analytics & Tools
 
