@@ -115,6 +115,8 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [IEX Cloud](https://iexcloud.io/) – Market data APIs for developers.
 - [FRED](https://fred.stlouisfed.org/) – Federal Reserve economic and financial data.
 
+- [AI 投研家园](https://ai.researches.cn/) – AI investment-research workspace and finance skill repository: data lookup across 70+ datasets and 10 million+ indicators, discovery and building of in-house research skills (520+ and growing), and a hosted MCP endpoint; companion WeChat public account; no trade execution.
+
 ## Modeling, Analytics & Tools
 
 - [Excel for Finance](https://support.microsoft.com/excel) – Core modeling tool for finance professionals.
