@@ -114,6 +114,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Quandl / Nasdaq Data Link](https://data.nasdaq.com/) – Financial and economic datasets.
 - [IEX Cloud](https://iexcloud.io/) – Market data APIs for developers.
 - [FRED](https://fred.stlouisfed.org/) – Federal Reserve economic and financial data.
+- [U.S. CPI-U Historical Inflation Dataset (1913–2026)](https://github.com/WooodHead/us-cpi-inflation-1913-2026-dataset) – MIT-licensed CSV and JSON dataset of U.S. BLS CPI-U annual averages (1913–2026, series CUUR0000SA0, 1982–84 = 100) with zero-dependency Python and Node.js purchasing power scripts.
 
 ## Modeling, Analytics & Tools
 
