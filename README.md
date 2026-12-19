@@ -103,6 +103,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [XBRL](https://www.xbrl.org/) – Standard for digital financial reporting.
 - [QuickBooks](https://quickbooks.intuit.com/) – Accounting software for businesses.
 - [FreshBooks](https://www.freshbooks.com/) – Cloud accounting for small businesses.
+- [FinancialStatement.io](https://financialstatement.io/) – Free online generator for linked income statements, balance sheets, and cash flow statements, with Excel and PDF export.
 
 ## Financial Data & APIs
 
