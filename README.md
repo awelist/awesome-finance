@@ -56,6 +56,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Bogleheads](https://www.bogleheads.org/) – Community and resources for long-term investing.
 - [Personal Capital](https://www.empower.com/) – Net worth tracking and retirement planning tools.
 - [AutoCat Compound Interest Calculator](https://autocatsol.com/dev/compound-interest-calculator.html) – Free in-browser compound interest calculator: a lump sum plus a monthly deposit, a year-by-year table and a CSV export, with no account and nothing sent.
+- [KoraKit Mortgage Extra Payment & Payoff Calculator](https://lewis4800.github.io/feedgrid-mvp/mortgage-extra-payment-payoff-calculator.html) – Free in-browser mortgage payoff calculator: loan balance, rate and term plus monthly, annual or one-time extra payments, with the interest saved against the original loan, months and years cut, the new payoff date and the month-by-month schedule. No signup.
 
 ## Corporate Finance
 
