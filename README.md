@@ -114,6 +114,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Quandl / Nasdaq Data Link](https://data.nasdaq.com/) – Financial and economic datasets.
 - [IEX Cloud](https://iexcloud.io/) – Market data APIs for developers.
 - [FRED](https://fred.stlouisfed.org/) – Federal Reserve economic and financial data.
+- [Desk Notes P2P Premium Data](https://pautadesk.xyz/p2p-premium/) – Daily Latin America USDT P2P premium measurements versus official USD rates, with methodology and downloadable data.
 
 ## Modeling, Analytics & Tools
 
