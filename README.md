@@ -114,6 +114,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Quandl / Nasdaq Data Link](https://data.nasdaq.com/) – Financial and economic datasets.
 - [IEX Cloud](https://iexcloud.io/) – Market data APIs for developers.
 - [FRED](https://fred.stlouisfed.org/) – Federal Reserve economic and financial data.
+- [AI K-Stock Data](https://aikstockdata.com) – Free Korean stock data API/MCP: KOSPI/KOSDAQ/KONEX closes and DART disclosures, no API key.
 
 ## Modeling, Analytics & Tools
 
