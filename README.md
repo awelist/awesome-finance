@@ -57,6 +57,8 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Personal Capital](https://www.empower.com/) – Net worth tracking and retirement planning tools.
 - [AutoCat Compound Interest Calculator](https://autocatsol.com/dev/compound-interest-calculator.html) – Free in-browser compound interest calculator: a lump sum plus a monthly deposit, a year-by-year table and a CSV export, with no account and nothing sent.
 
+- [HomeCostCalcPro](https://homecostcalcpro.com) – Free home renovation cost calculators for budgeting drywall, paint, flooring, roofing and remodels.
+
 ## Corporate Finance
 
 - [Corporate Finance Institute](https://corporatefinanceinstitute.com/) – Training and resources for corporate finance professionals.
