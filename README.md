@@ -109,12 +109,12 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Adanos](https://api.adanos.org/docs) – Market sentiment API for stocks and crypto, using Reddit, X / FinTwit, financial news, and Polymarket signals.
 - [Eulerpool](https://eulerpool.com/financial-data-api) – Financial data API for stocks, ETFs, crypto, forex, bonds, and macroeconomic datasets.
 - [Firecrawl Alexandria](https://alexandria.firecrawl.dev/categories/finance?utm_source=awesome-finance&utm_medium=integration) – Catalog of finance data providers, including SEC EDGAR filings and XBRL facts, EODHD fundamentals, and stock, crypto, and FX prices, all behind one Firecrawl API key.
+- [FranchisorMap](https://franchisormap.com/studies) - Open CC BY 4.0 dataset and no-auth Remote MCP server covering 1,989 US franchise systems (4,361 state FDDs), 35,217 SBA 7(a)/504 loans across 1,751 banks, and 726 Item 8 supply-chain disclosures.
 - [Yahoo Finance](https://finance.yahoo.com/) – Market data, quotes, and financial news.
 - [Alpha Vantage](https://www.alphavantage.co/) – Free APIs for stock, forex, and crypto data.
 - [Quandl / Nasdaq Data Link](https://data.nasdaq.com/) – Financial and economic datasets.
 - [IEX Cloud](https://iexcloud.io/) – Market data APIs for developers.
 - [FRED](https://fred.stlouisfed.org/) – Federal Reserve economic and financial data.
-
 ## Modeling, Analytics & Tools
 
 - [Excel for Finance](https://support.microsoft.com/excel) – Core modeling tool for finance professionals.
