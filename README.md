@@ -56,6 +56,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Bogleheads](https://www.bogleheads.org/) – Community and resources for long-term investing.
 - [Personal Capital](https://www.empower.com/) – Net worth tracking and retirement planning tools.
 - [AutoCat Compound Interest Calculator](https://autocatsol.com/dev/compound-interest-calculator.html) – Free in-browser compound interest calculator: a lump sum plus a monthly deposit, a year-by-year table and a CSV export, with no account and nothing sent.
+- [HomeCostCalcPro](https://homecostcalcpro.com) – Free home project cost calculators for estimating material quantities and budgets for drywall, paint, flooring, tile, concrete, roofing, HVAC, and remodels, with editable prices and no account required.
 
 ## Corporate Finance
 
