@@ -56,6 +56,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Bogleheads](https://www.bogleheads.org/) – Community and resources for long-term investing.
 - [Personal Capital](https://www.empower.com/) – Net worth tracking and retirement planning tools.
 - [AutoCat Compound Interest Calculator](https://autocatsol.com/dev/compound-interest-calculator.html) – Free in-browser compound interest calculator: a lump sum plus a monthly deposit, a year-by-year table and a CSV export, with no account and nothing sent.
+- [MasterKey Free Tools](https://masterkeydigital.github.io/masterkey-tools/) – Free in-browser calculators for subscription costs, freelance hourly rates, emergency funds and debt payoff, marketplace seller margins, Airbnb profit, estate distribution, contractor bids and small-SaaS MRR, churn and runway, with no account and nothing stored.
 
 ## Corporate Finance
 
