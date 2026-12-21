@@ -63,6 +63,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Valuation Models](https://www.wallstreetprep.com/knowledge/valuation-methods/) – Guides to DCF, comparables, and precedent transactions.
 - [Mergers & Acquisitions Guide](https://www.investopedia.com/terms/m/mergersandacquisitions.asp) – Overview of M&A concepts and structures.
 - [Capital Structure Theory](https://www.investopedia.com/terms/c/capitalstructure.asp) – Debt and equity financing fundamentals.
+- [FP&A and Revenue Forecasting Systems](https://athar-karim.github.io/fpa-revenue-forecasting/) – Guide to eight open, browser-based FP&A demos on synthetic data, covering line-level forecast back-testing, WAPE scorecards, revenue flash, revenue bridges, price increases and cohort payback.
 
 ## Quantitative Finance
 
