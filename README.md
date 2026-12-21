@@ -56,6 +56,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Bogleheads](https://www.bogleheads.org/) – Community and resources for long-term investing.
 - [Personal Capital](https://www.empower.com/) – Net worth tracking and retirement planning tools.
 - [AutoCat Compound Interest Calculator](https://autocatsol.com/dev/compound-interest-calculator.html) – Free in-browser compound interest calculator: a lump sum plus a monthly deposit, a year-by-year table and a CSV export, with no account and nothing sent.
+- [Thewealthoraa Finance Tools](https://thewealthoraa.com/tools/) – Client-side personal finance calculator suite covering compound interest with inflation adjustment, monthly investment projections, loan amortization, retirement planning, savings goals, FX currency conversion, and market movers.
 
 ## Corporate Finance
 
