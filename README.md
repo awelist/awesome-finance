@@ -118,6 +118,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 ## Modeling, Analytics & Tools
 
 - [Excel for Finance](https://support.microsoft.com/excel) – Core modeling tool for finance professionals.
+- [Fair Value Calculator](https://www.fairvalue-calculator.com/) - Stock valuation tool that estimates a fair value from up to 26 valuation models and a 0-100 quality score from 37 factors for 40,000+ listed stocks, with its methodology and a backtest including failed companies published.
 - [Python for Finance](https://www.python.org/) – Programming ecosystem for financial analysis.
 - [R Finance Packages](https://cran.r-project.org/web/views/Finance.html) – Statistical and financial modeling tools.
 - [MATLAB Finance Toolbox](https://www.mathworks.com/products/finance.html) – Quantitative finance and risk modeling tools.
