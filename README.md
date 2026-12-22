@@ -56,6 +56,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Bogleheads](https://www.bogleheads.org/) – Community and resources for long-term investing.
 - [Personal Capital](https://www.empower.com/) – Net worth tracking and retirement planning tools.
 - [AutoCat Compound Interest Calculator](https://autocatsol.com/dev/compound-interest-calculator.html) – Free in-browser compound interest calculator: a lump sum plus a monthly deposit, a year-by-year table and a CSV export, with no account and nothing sent.
+- [PixelNoteStudio Free Calculators](https://pixelnotestudio.github.io/seller-delivery-calculators/) – Seven free single-file browser calculators for sellers, freelancers and salaried workers: seller margin and marketplace fees, delivery-app fees, VAT and freelancer income tax, creator fees (Gumroad, Etsy, Payhip, Ko-fi, Stripe, PayPal), freelance hourly rate and quotes, Korean salary take-home and severance, and Korean year-end tax refund. No account; inputs stay in the browser; MIT-licensed source on GitHub.
 
 ## Corporate Finance
 
