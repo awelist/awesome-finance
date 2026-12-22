@@ -66,6 +66,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 ## Quantitative Finance
 
+- [QuantDinger](https://github.com/OpenByteInc/QuantDinger) – Self-hosted Python platform for researching factors, backtesting strategies and tracking simulated trades across markets.
 - [QuantLib](https://www.quantlib.org/) – Open-source library for quantitative finance modeling.
 - [Zipline](https://www.zipline.io/) – Algorithmic trading library for backtesting strategies.
 - [Backtrader](https://www.backtrader.com/) – Python framework for trading strategy development.
