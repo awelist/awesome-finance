@@ -103,6 +103,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [XBRL](https://www.xbrl.org/) – Standard for digital financial reporting.
 - [QuickBooks](https://quickbooks.intuit.com/) – Accounting software for businesses.
 - [FreshBooks](https://www.freshbooks.com/) – Cloud accounting for small businesses.
+- [SheetParser](https://sheetparser.com/) – Bank statement PDF and scan converter to balanced Excel (`.xlsx`) workbooks with row-level balance verification and source-page provenance, plus CSV, Xero, and QuickBooks `.QBO` exports.
 
 ## Financial Data & APIs
 
