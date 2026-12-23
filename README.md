@@ -118,6 +118,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 ## Modeling, Analytics & Tools
 
+- [Analogues Sector Rotation Map](https://analogues.com/sectors/) – Free, no-login 11-sector GICS rotation compass and market breadth tracker (derived-only metrics, delayed end-of-day updates). Research and education only.
 - [Excel for Finance](https://support.microsoft.com/excel) – Core modeling tool for finance professionals.
 - [Python for Finance](https://www.python.org/) – Programming ecosystem for financial analysis.
 - [R Finance Packages](https://cran.r-project.org/web/views/Finance.html) – Statistical and financial modeling tools.
