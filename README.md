@@ -56,6 +56,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Bogleheads](https://www.bogleheads.org/) – Community and resources for long-term investing.
 - [Personal Capital](https://www.empower.com/) – Net worth tracking and retirement planning tools.
 - [AutoCat Compound Interest Calculator](https://autocatsol.com/dev/compound-interest-calculator.html) – Free in-browser compound interest calculator: a lump sum plus a monthly deposit, a year-by-year table and a CSV export, with no account and nothing sent.
+- [Private Apple Pay Shortcuts](https://github.com/scales-baby/private-apple-pay-shortcuts) – Apple Shortcuts recipes that log iPhone Apple Pay taps to a CSV file, with a TypeScript and Swift parser for bank alerts (MIT).
 
 ## Corporate Finance
 
