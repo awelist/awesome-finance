@@ -115,6 +115,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Quandl / Nasdaq Data Link](https://data.nasdaq.com/) – Financial and economic datasets.
 - [IEX Cloud](https://iexcloud.io/) – Market data APIs for developers.
 - [FRED](https://fred.stlouisfed.org/) – Federal Reserve economic and financial data.
+- [Mooncatcher Wire](https://www.mooncatcherwire.com/agents/) – Live crypto news wire ranked by market impact, with a free keyless MCP server and public RSS feeds.
 
 ## Modeling, Analytics & Tools
 
