@@ -56,6 +56,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Bogleheads](https://www.bogleheads.org/) – Community and resources for long-term investing.
 - [Personal Capital](https://www.empower.com/) – Net worth tracking and retirement planning tools.
 - [AutoCat Compound Interest Calculator](https://autocatsol.com/dev/compound-interest-calculator.html) – Free in-browser compound interest calculator: a lump sum plus a monthly deposit, a year-by-year table and a CSV export, with no account and nothing sent.
+- [OvertimeKit](https://overtimekit.pages.dev/) – Free 2026 US overtime pay calculator covering FLSA time and a half, state daily overtime rules in California, Alaska, Nevada, Colorado, Oregon and Washington, salary, holiday, biweekly, bonus and weighted-rate overtime, and the IRC §225 no-tax-on-overtime deduction, with each result showing its formula and official IRS and DOL sources.
 
 ## Corporate Finance
 
