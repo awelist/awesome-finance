@@ -103,6 +103,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [XBRL](https://www.xbrl.org/) – Standard for digital financial reporting.
 - [QuickBooks](https://quickbooks.intuit.com/) – Accounting software for businesses.
 - [FreshBooks](https://www.freshbooks.com/) – Cloud accounting for small businesses.
+- [Acquill Free Tools](https://acquill.com/free-tools) – Browser-based Canadian tax and accounting calculators for business owners and accountants, including salary vs dividend, small business corporate tax, CCA, trial balance to GIFI mapping, and bank statement PDF to CSV.
 
 ## Financial Data & APIs
 
