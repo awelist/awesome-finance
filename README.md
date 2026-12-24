@@ -103,6 +103,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [XBRL](https://www.xbrl.org/) – Standard for digital financial reporting.
 - [QuickBooks](https://quickbooks.intuit.com/) – Accounting software for businesses.
 - [FreshBooks](https://www.freshbooks.com/) – Cloud accounting for small businesses.
+- [LLCformation.cc (For Bookkeepers & Tax Preparers)](https://llcformation.cc/set-up-an-llc-for-a-client) – Free 51-state US LLC formation, state LLC tax return, S-corporation election, and IRS form signer reference with client-side PDF form fillers and CC BY 4.0 CSV dataset.
 
 ## Financial Data & APIs
 
