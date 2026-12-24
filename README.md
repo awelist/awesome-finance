@@ -50,6 +50,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 ## Personal Finance
 
+- [efifi](https://efifi.com/) – Free 2026 US after-tax yield calculators comparing ETFs, T-bills and savings by state, income and filing status.
 - [Mint](https://mint.intuit.com/) – Personal budgeting and expense tracking platform.
 - [YNAB](https://www.youneedabudget.com/) – Zero-based budgeting software.
 - [NerdWallet](https://www.nerdwallet.com/) – Consumer finance advice and comparisons.
