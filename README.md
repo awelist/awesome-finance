@@ -73,6 +73,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [QSTrader](https://github.com/mhallsmoore/qstrader) – Event-driven backtesting engine.
 - [LumiBot](https://github.com/Lumiwealth/lumibot) - Python framework for backtesting and live trading with the same strategy code.
 - [AlphaSift](https://github.com/ZhuLinsen/alphasift) - Open-source 7-market equity screening CLI, STDIO MCP server, and verifiable T+N paper track-record engine.
+- [US Stock RS VCP Radar](https://github.com/farapril/-us-stock-rs-vcp-radar-) - Open-source Python screener for U.S. equities implementing Mark Minervini's 8-point Trend Template, relative strength ranking, and a QQQ/SPY 200-SMA regime filter, paired with a live daily radar.
 
 ## Fintech & Payments
 
