@@ -123,6 +123,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [R Finance Packages](https://cran.r-project.org/web/views/Finance.html) – Statistical and financial modeling tools.
 - [MATLAB Finance Toolbox](https://www.mathworks.com/products/finance.html) – Quantitative finance and risk modeling tools.
 - [Power BI](https://powerbi.microsoft.com/) – Financial dashboards and reporting.
+- [TitanCraft Compliance Calculators](https://yieldpulse.top/) – Free, 100% client-side browser calculators for statutory compliance, payroll, tax, and CAM reconciliation with zero uploads or sign-up.
 
 ## Regulation & Compliance
 
