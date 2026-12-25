@@ -98,6 +98,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 ## Accounting & Reporting
 
+- [Bank Statement Formatter](https://bankstatementformatter.com/) – Browser-based converter that parses text-based bank and credit card statement PDFs (and QBO/QFX/OFX files) into Excel, CSV, or QuickBooks-ready outputs locally without uploading files; includes balance verification and optional paid cloud OCR for scanned statements.
 - [IFRS](https://www.ifrs.org/) – International Financial Reporting Standards.
 - [GAAP](https://www.fasb.org/) – U.S. Generally Accepted Accounting Principles.
 - [XBRL](https://www.xbrl.org/) – Standard for digital financial reporting.
