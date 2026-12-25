@@ -135,6 +135,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 ## Learning Resources
 
 ### Tutorials
+- [Everframe Labs Spreadsheet Audit Worked Example](https://everframelabs.com/spreadsheet-cleanup-sample/) – A free downloadable exercise auditing a fictional 36-row invoice tracker with 12 defects, pairing each finding with its cell and dollar effect, the cleaned workbook, and a 12-point checklist.
 - [Cash Flow Lifestyle](https://cashflow.lifestyle/wiki/getting-started/) – A free browser-based exercise for practicing cash-flow, loan-payment, and investment decisions with fictional amounts.
 - [Khan Academy Finance](https://www.khanacademy.org/economics-finance-domain) – Introductory finance and investing lessons.
 - [CFA Program Curriculum](https://www.cfainstitute.org/programs/cfa/curriculum) – Comprehensive investment education.
