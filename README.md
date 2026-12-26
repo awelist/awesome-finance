@@ -49,6 +49,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Derivatives Reference](https://www.investopedia.com/terms/d/derivative.asp) – Explanation of options, futures, and swaps.
 
 ## Personal Finance
+- [401kCalc](https://401kcalc.net/) – Free 401(k) retirement calculator with 2026 & 2027 IRS contribution limits, employer matching, and Roth vs Traditional comparisons.
 
 - [Mint](https://mint.intuit.com/) – Personal budgeting and expense tracking platform.
 - [YNAB](https://www.youneedabudget.com/) – Zero-based budgeting software.
