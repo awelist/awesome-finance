@@ -50,6 +50,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 ## Personal Finance
 
+- [Debt Payoff Calculator](https://fadedflystv-cyber.github.io/debt-payoff-calculator/) – Free in-browser calculator that compares the debt snowball and avalanche methods month by month, showing payoff time and total interest for each, with no account and nothing sent.
 - [Mint](https://mint.intuit.com/) – Personal budgeting and expense tracking platform.
 - [YNAB](https://www.youneedabudget.com/) – Zero-based budgeting software.
 - [NerdWallet](https://www.nerdwallet.com/) – Consumer finance advice and comparisons.
