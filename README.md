@@ -111,6 +111,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Equibles](https://equibles.com/) – Company fundamentals and filings data for US and international stocks, through a REST API, an MCP server for AI assistants, and free web pages: as-reported financial statements, SEC filings, earnings call transcripts, insider trades, 13F holdings, index constituents, and stock prices.
 - [Eulerpool](https://eulerpool.com/financial-data-api) – Financial data API for stocks, ETFs, crypto, forex, bonds, and macroeconomic datasets.
 - [Firecrawl Alexandria](https://alexandria.firecrawl.dev/categories/finance?utm_source=awesome-finance&utm_medium=integration) – Catalog of finance data providers, including SEC EDGAR filings and XBRL facts, EODHD fundamentals, and stock, crypto, and FX prices, all behind one Firecrawl API key.
+- [Holder.top](https://holder.top) – Institutional holdings data from SEC EDGAR filings (13F, 13D/G, Form 4), with top-holder lists for stocks and funds traceable to the source filing.
 - [Signal Lab](https://signal-lab.qdt.ai) – Catalog of free finance, economics and research data sources, updated daily, listing each source's licence and whether it needs a key, with a free remote MCP server for AI assistants.
 - [Yahoo Finance](https://finance.yahoo.com/) – Market data, quotes, and financial news.
 - [Alpha Vantage](https://www.alphavantage.co/) – Free APIs for stock, forex, and crypto data.
