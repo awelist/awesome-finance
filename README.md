@@ -104,6 +104,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [XBRL](https://www.xbrl.org/) – Standard for digital financial reporting.
 - [QuickBooks](https://quickbooks.intuit.com/) – Accounting software for businesses.
 - [FreshBooks](https://www.freshbooks.com/) – Cloud accounting for small businesses.
+- [ledes-validator](https://github.com/jason11758/ledes-validator) – Zero-dependency MIT offline CLI and library for validating LEDES 1998B legal e-billing files (headers, YYYYMMDD dates, integer-cent line math, invoice totals, and UTBMS code checks).
 
 ## Financial Data & APIs
 
