@@ -56,6 +56,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Bogleheads](https://www.bogleheads.org/) – Community and resources for long-term investing.
 - [Personal Capital](https://www.empower.com/) – Net worth tracking and retirement planning tools.
 - [AutoCat Compound Interest Calculator](https://autocatsol.com/dev/compound-interest-calculator.html) – Free in-browser compound interest calculator: a lump sum plus a monthly deposit, a year-by-year table and a CSV export, with no account and nothing sent.
+- [FlatRateMath](https://github.com/scrapertweeter3-prog/flatratemath) – Stdlib-only Python CLI that prices a fixed-bid project, a staff hire, and a flat subscription on cost per delivered request, so flat-rate deals can be compared against hourly work before committing.
 
 ## Corporate Finance
 
