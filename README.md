@@ -117,6 +117,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Quandl / Nasdaq Data Link](https://data.nasdaq.com/) – Financial and economic datasets.
 - [IEX Cloud](https://iexcloud.io/) – Market data APIs for developers.
 - [FRED](https://fred.stlouisfed.org/) – Federal Reserve economic and financial data.
+- [Observatório de Taxas](https://observatoriodetaxas.tec.br) – Free Brazilian economic indicators and prices from official sources (Banco Central and ANP): SGS time series, bank credit interest rates and weekly fuel prices, as public JSON data with an OpenAPI specification and a public MCP server.
 
 ## Modeling, Analytics & Tools
 
