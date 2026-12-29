@@ -50,6 +50,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 ## Personal Finance
 
+- [Canadian Adjusted Cost Base Checklist for Taxable Investors](https://mycostbase.ca/guides/canadian-adjusted-cost-base-checklist/) - Free Canadian tax checklist with worked examples and downloadable templates for reviewing ACB, T5008 slips, foreign-currency trades, ETF distributions, DRIPs, and multi-brokerage holdings before filing.
 - [Mint](https://mint.intuit.com/) – Personal budgeting and expense tracking platform.
 - [YNAB](https://www.youneedabudget.com/) – Zero-based budgeting software.
 - [NerdWallet](https://www.nerdwallet.com/) – Consumer finance advice and comparisons.
@@ -117,6 +118,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Quandl / Nasdaq Data Link](https://data.nasdaq.com/) – Financial and economic datasets.
 - [IEX Cloud](https://iexcloud.io/) – Market data APIs for developers.
 - [FRED](https://fred.stlouisfed.org/) – Federal Reserve economic and financial data.
+- [Tokyo Condo Explorer](https://tokyo-condo-explorer.japandigitalworks.workers.dev/) - Free explorer for a selected sample of historical Tokyo condominium transactions derived from Japan MLIT open data, with filters, ward-level price summaries, CSV export, and a companion Python analysis tool.
 
 ## Modeling, Analytics & Tools
 
