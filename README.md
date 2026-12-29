@@ -104,6 +104,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [XBRL](https://www.xbrl.org/) – Standard for digital financial reporting.
 - [QuickBooks](https://quickbooks.intuit.com/) – Accounting software for businesses.
 - [FreshBooks](https://www.freshbooks.com/) – Cloud accounting for small businesses.
+- [QuickSinq](https://quicksinq.com/) — Bookkeeping integration that lets US and Canadian businesses review supported PayPal Business transactions and fees before posting to Wave.
 
 ## Financial Data & APIs
 
