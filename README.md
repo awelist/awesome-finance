@@ -2,13 +2,13 @@
 
 
 
-[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) [![DOI](https://zenodo.org/badge/1116259663.svg)](https://doi.org/10.5281/zenodo.19673343)
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) [![DOI](https://zenodo.org/badge/1116259663.svg)](https://doi.org/10.5281/zenodo.19673343)
 
 📌 This repository is archived with Zenodo and can be cited using the DOI above.
 
 > A curated list of tools, platforms, datasets, libraries, research resources, and learning materials for **finance**, spanning personal finance, corporate finance, markets, fintech, quantitative finance, and financial analytics.
 
-_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
 
 ## Table of Contents
 
@@ -50,13 +50,14 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 ## Personal Finance
 
-- [Canadian Adjusted Cost Base Checklist for Taxable Investors](https://mycostbase.ca/guides/canadian-adjusted-cost-base-checklist/) - Free Canadian tax checklist with worked examples and downloadable templates for reviewing ACB, T5008 slips, foreign-currency trades, ETF distributions, DRIPs, and multi-brokerage holdings before filing.
+- [Canadian Adjusted Cost Base Checklist for Taxable Investors](https://mycostbase.ca/guides/canadian-adjusted-cost-base-checklist/) — Free Canadian tax checklist with worked examples and downloadable templates for reviewing ACB, T5008 slips, foreign-currency trades, ETF distributions, DRIPs, and multi-brokerage holdings before filing.
 - [Mint](https://mint.intuit.com/) – Personal budgeting and expense tracking platform.
 - [YNAB](https://www.youneedabudget.com/) – Zero-based budgeting software.
 - [NerdWallet](https://www.nerdwallet.com/) – Consumer finance advice and comparisons.
 - [Bogleheads](https://www.bogleheads.org/) – Community and resources for long-term investing.
 - [Personal Capital](https://www.empower.com/) – Net worth tracking and retirement planning tools.
 - [AutoCat Compound Interest Calculator](https://autocatsol.com/dev/compound-interest-calculator.html) – Free in-browser compound interest calculator: a lump sum plus a monthly deposit, a year-by-year table and a CSV export, with no account and nothing sent.
+- [CalcQuick Savings Goal Calculator](https://www.calcquick.net/en/tools/savings-goal-calculator/) – Calculates the monthly contribution needed to reach a savings target, accounting for current savings, interest, compounding frequency, and contribution timing.
 
 ## Corporate Finance
 
@@ -73,8 +74,8 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Backtrader](https://www.backtrader.com/) – Python framework for trading strategy development.
 - [PyPortfolioOpt](https://pyportfolioopt.readthedocs.io/) – Portfolio optimization library.
 - [QSTrader](https://github.com/mhallsmoore/qstrader) – Event-driven backtesting engine.
-- [LumiBot](https://github.com/Lumiwealth/lumibot) - Python framework for backtesting and live trading with the same strategy code.
-- [AlphaSift](https://github.com/ZhuLinsen/alphasift) - Open-source 7-market equity screening CLI, STDIO MCP server, and verifiable T+N paper track-record engine.
+- [LumiBot](https://github.com/Lumiwealth/lumibot) — Python framework for backtesting and live trading with the same strategy code.
+- [AlphaSift](https://github.com/ZhuLinsen/alphasift) — Open-source 7-market equity screening CLI, STDIO MCP server, and verifiable T+N paper track-record engine.
 
 ## Fintech & Payments
 
@@ -118,7 +119,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Quandl / Nasdaq Data Link](https://data.nasdaq.com/) – Financial and economic datasets.
 - [IEX Cloud](https://iexcloud.io/) – Market data APIs for developers.
 - [FRED](https://fred.stlouisfed.org/) – Federal Reserve economic and financial data.
-- [Tokyo Condo Explorer](https://tokyo-condo-explorer.japandigitalworks.workers.dev/) - Free explorer for a selected sample of historical Tokyo condominium transactions derived from Japan MLIT open data, with filters, ward-level price summaries, CSV export, and a companion Python analysis tool.
+- [Tokyo Condo Explorer](https://tokyo-condo-explorer.japandigitalworks.workers.dev/) — Free explorer for a selected sample of historical Tokyo condominium transactions derived from Japan MLIT open data, with filters, ward-level price summaries, CSV export, and a companion Python analysis tool.
 
 ## Modeling, Analytics & Tools
 
@@ -144,6 +145,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Khan Academy Finance](https://www.khanacademy.org/economics-finance-domain) – Introductory finance and investing lessons.
 - [CFA Program Curriculum](https://www.cfainstitute.org/programs/cfa/curriculum) – Comprehensive investment education.
 - [Coursera Finance Courses](https://www.coursera.org/browse/business/finance) – University-backed finance programs.
+- [Synthetic drawdown boundary tests](https://github.com/almoslim4/synthetic-drawdown-boundary-tests) – Educational fixture with synthetic equity paths and reproducible tests comparing static, end-of-day, and intraday trailing drawdown thresholds.
 
 ### Guides
 
@@ -159,11 +161,11 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 ## Related Awesome Lists
 
-- [Awesome Economics](https://github.com/brandonhimpfen/awesome-economics)
-- [Awesome Fintech](https://github.com/brandonhimpfen/awesome-fintech)
-- [Awesome Data Science](https://github.com/brandonhimpfen/awesome-data-science)
-- [Awesome APIs](https://github.com/brandonhimpfen/awesome-apis)
-- [Awesome SaaS](https://github.com/brandonhimpfen/awesome-saas)
+- [Awesome Economics](https://github.com/awelist/awesome-economics)
+- [Awesome Fintech](https://github.com/awelist/awesome-fintech)
+- [Awesome Data Science](https://github.com/awelist/awesome-data-science)
+- [Awesome APIs](https://github.com/awelist/awesome-apis)
+- [Awesome SaaS](https://github.com/awelist/awesome-saas)
 
 ## Contribute
 
