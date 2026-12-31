@@ -34,6 +34,8 @@ toc = auto
     | - [Personal Capital](https://www.empower.com/) – Net worth tracking and retirement planning tools.
     | - [AutoCat Compound Interest Calculator](https://autocatsol.com/dev/compound-interest-calculator.html) – Free in-browser compound interest calculator: a lump sum plus a monthly deposit, a year-by-year table and a CSV export, with no account and nothing sent.
     | - [CalcQuick Savings Goal Calculator](https://www.calcquick.net/en/tools/savings-goal-calculator/) – Calculates the monthly contribution needed to reach a savings target, accounting for current savings, interest, compounding frequency, and contribution timing.
+    | - [Geld Kompass Pro Emergency Fund Calculator](https://geld-kompass.com/en/calculators/emergency-fund-calculator/) – Browser-based emergency fund calculator that estimates a savings target, remaining funding gap, and time to reach the target from essential monthly expenses, coverage period, existing savings, and planned contributions.
+    | - [True Cost-Per-Use Calculator](https://isitworthbuying.org/tools/true-cost-calculator/) – Browser-based purchase calculator that estimates cost per use and ownership costs using purchase price, shipping, checkout extras, recurring fees, expected lifespan, and usage frequency.
   }
 
   section "Corporate Finance" {
@@ -96,6 +98,7 @@ toc = auto
     | - [IEX Cloud](https://iexcloud.io/) – Market data APIs for developers.
     | - [FRED](https://fred.stlouisfed.org/) – Federal Reserve economic and financial data.
     | - [Tokyo Condo Explorer](https://tokyo-condo-explorer.japandigitalworks.workers.dev/) — Free explorer for a selected sample of historical Tokyo condominium transactions derived from Japan MLIT open data, with filters, ward-level price summaries, CSV export, and a companion Python analysis tool.
+    | - [SecBot](https://secbot.trade/agents) – Hosted financial data and research MCP server providing tools for querying SEC filings, insider transactions, institutional holdings, congressional trades, lobbying, FDA events, analyst ratings, economic indicators, government contracts, and market signals.
   }
 
   section "Modeling, Analytics & Tools" {
@@ -104,6 +107,7 @@ toc = auto
     | - [R Finance Packages](https://cran.r-project.org/web/views/Finance.html) – Statistical and financial modeling tools.
     | - [MATLAB Finance Toolbox](https://www.mathworks.com/products/finance.html) – Quantitative finance and risk modeling tools.
     | - [Power BI](https://powerbi.microsoft.com/) – Financial dashboards and reporting.
+    | - [Gloom](https://gloom.sh/) – Open-source financial research application for desktop, browser, and terminal, with company financials, charts, SEC filings, options analysis, market news, macroeconomic data, portfolio tracking, and extensible data-provider plugins.
   }
 
   section "Regulation & Compliance" {
