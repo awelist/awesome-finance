@@ -123,6 +123,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [FRED](https://fred.stlouisfed.org/) – Federal Reserve economic and financial data.
 - [Tokyo Condo Explorer](https://tokyo-condo-explorer.japandigitalworks.workers.dev/) — Free explorer for a selected sample of historical Tokyo condominium transactions derived from Japan MLIT open data, with filters, ward-level price summaries, CSV export, and a companion Python analysis tool.
 - [SecBot](https://secbot.trade/agents) – Hosted financial data and research MCP server providing tools for querying SEC filings, insider transactions, institutional holdings, congressional trades, lobbying, FDA events, analyst ratings, economic indicators, government contracts, and market signals.
+- [AI K-Stock Data](https://aikstockdata.com) – Free, keyless Korean equity data for KOSPI, KOSDAQ and KONEX, including T+1 closing prices, DART disclosures, earnings, JSON/CSV datasets, an OpenAPI specification and a remote MCP server.
 
 ## Modeling, Analytics & Tools
 
