@@ -61,6 +61,8 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Geld Kompass Pro Emergency Fund Calculator](https://geld-kompass.com/en/calculators/emergency-fund-calculator/) – Browser-based emergency fund calculator that estimates a savings target, remaining funding gap, and time to reach the target from essential monthly expenses, coverage period, existing savings, and planned contributions.
 - [True Cost-Per-Use Calculator](https://isitworthbuying.org/tools/true-cost-calculator/) – Browser-based purchase calculator that estimates cost per use and ownership costs using purchase price, shipping, checkout extras, recurring fees, expected lifespan, and usage frequency.
 
+- [Elegant Life Calculators](https://elegantlifeguides.com/calculators/) – Free browser calculators for discounts, split bills, percentages and everyday money decisions, each showing its method and a worked example, with no account needed.
+
 ## Corporate Finance
 
 - [Corporate Finance Institute](https://corporatefinanceinstitute.com/) – Training and resources for corporate finance professionals.
