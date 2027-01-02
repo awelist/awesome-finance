@@ -36,6 +36,7 @@ toc = auto
     | - [CalcQuick Savings Goal Calculator](https://www.calcquick.net/en/tools/savings-goal-calculator/) – Calculates the monthly contribution needed to reach a savings target, accounting for current savings, interest, compounding frequency, and contribution timing.
     | - [Geld Kompass Pro Emergency Fund Calculator](https://geld-kompass.com/en/calculators/emergency-fund-calculator/) – Browser-based emergency fund calculator that estimates a savings target, remaining funding gap, and time to reach the target from essential monthly expenses, coverage period, existing savings, and planned contributions.
     | - [True Cost-Per-Use Calculator](https://isitworthbuying.org/tools/true-cost-calculator/) – Browser-based purchase calculator that estimates cost per use and ownership costs using purchase price, shipping, checkout extras, recurring fees, expected lifespan, and usage frequency.
+    | - [Onilab UK Wedding Budget & Split Calculator](https://onilab-tools.github.io/wedding-budget/) – Free UK wedding budget calculator that splits a budget across eight categories, shares it between partners and family, sets a monthly saving target and dates three payments from the wedding day.
   }
 
   section "Corporate Finance" {
