@@ -1,36 +1,36 @@
-# Awesome Finance [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists)
+# Awesome Finance
 
-[![DOI](https://zenodo.org/badge/1116259663.svg)](https://doi.org/10.5281/zenodo.19673343) <br />
-[![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) 
-[![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) 
-[![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) 
-[![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) 
-[![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
-[![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) 
-[![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
+
+
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) [![DOI](https://zenodo.org/badge/1116259663.svg)](https://doi.org/10.5281/zenodo.19673343)
 
 📌 This repository is archived with Zenodo and can be cited using the DOI above.
 
 > A curated list of tools, platforms, datasets, libraries, research resources, and learning materials for **finance**, spanning personal finance, corporate finance, markets, fintech, quantitative finance, and financial analytics.
 
-_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
 
-## Contents
+## Table of Contents
 
-- [Foundations & References](#foundations--references)
-- [Financial Markets & Instruments](#financial-markets--instruments)
+- [Foundations & References](#foundations-references)
+- [Financial Markets & Instruments](#financial-markets-instruments)
 - [Personal Finance](#personal-finance)
 - [Corporate Finance](#corporate-finance)
 - [Quantitative Finance](#quantitative-finance)
-- [Fintech & Payments](#fintech--payments)
-- [Banking & Financial Infrastructure](#banking--financial-infrastructure)
+- [Fintech & Payments](#fintech-payments)
+- [Banking & Financial Infrastructure](#banking-financial-infrastructure)
 - [Risk Management](#risk-management)
-- [Accounting & Reporting](#accounting--reporting)
-- [Financial Data & APIs](#financial-data--apis)
-- [Modeling, Analytics & Tools](#modeling-analytics--tools)
-- [Regulation & Compliance](#regulation--compliance)
+- [Accounting & Reporting](#accounting-reporting)
+- [Financial Data & APIs](#financial-data-apis)
+- [Modeling, Analytics & Tools](#modeling-analytics-tools)
+- [Regulation & Compliance](#regulation-compliance)
 - [Learning Resources](#learning-resources)
+  - [Tutorials](#tutorials)
+  - [Guides](#guides)
+  - [Courses](#courses)
 - [Related Awesome Lists](#related-awesome-lists)
+- [Contribute](#contribute)
+- [License](#license)
 
 ## Foundations & References
 
@@ -50,12 +50,17 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 ## Personal Finance
 
+- [Canadian Adjusted Cost Base Checklist for Taxable Investors](https://mycostbase.ca/guides/canadian-adjusted-cost-base-checklist/) — Free Canadian tax checklist with worked examples and downloadable templates for reviewing ACB, T5008 slips, foreign-currency trades, ETF distributions, DRIPs, and multi-brokerage holdings before filing.
 - [Mint](https://mint.intuit.com/) – Personal budgeting and expense tracking platform.
 - [YNAB](https://www.youneedabudget.com/) – Zero-based budgeting software.
 - [NerdWallet](https://www.nerdwallet.com/) – Consumer finance advice and comparisons.
 - [Bogleheads](https://www.bogleheads.org/) – Community and resources for long-term investing.
 - [Personal Capital](https://www.empower.com/) – Net worth tracking and retirement planning tools.
 - [AutoCat Compound Interest Calculator](https://autocatsol.com/dev/compound-interest-calculator.html) – Free in-browser compound interest calculator: a lump sum plus a monthly deposit, a year-by-year table and a CSV export, with no account and nothing sent.
+- [CalcQuick Savings Goal Calculator](https://www.calcquick.net/en/tools/savings-goal-calculator/) – Calculates the monthly contribution needed to reach a savings target, accounting for current savings, interest, compounding frequency, and contribution timing.
+- [Geld Kompass Pro Emergency Fund Calculator](https://geld-kompass.com/en/calculators/emergency-fund-calculator/) – Browser-based emergency fund calculator that estimates a savings target, remaining funding gap, and time to reach the target from essential monthly expenses, coverage period, existing savings, and planned contributions.
+- [True Cost-Per-Use Calculator](https://isitworthbuying.org/tools/true-cost-calculator/) – Browser-based purchase calculator that estimates cost per use and ownership costs using purchase price, shipping, checkout extras, recurring fees, expected lifespan, and usage frequency.
+- [Onilab UK Wedding Budget & Split Calculator](https://onilab-tools.github.io/wedding-budget/) – Free UK wedding budget calculator that splits a budget across eight categories, shares it between partners and family, sets a monthly saving target and dates three payments from the wedding day.
 
 ## Corporate Finance
 
@@ -66,13 +71,14 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 ## Quantitative Finance
 
+- [QuantDinger](https://github.com/OpenByteInc/QuantDinger) – Self-hosted Python platform for researching factors, backtesting strategies and tracking simulated trades across markets.
 - [QuantLib](https://www.quantlib.org/) – Open-source library for quantitative finance modeling.
 - [Zipline](https://www.zipline.io/) – Algorithmic trading library for backtesting strategies.
 - [Backtrader](https://www.backtrader.com/) – Python framework for trading strategy development.
 - [PyPortfolioOpt](https://pyportfolioopt.readthedocs.io/) – Portfolio optimization library.
 - [QSTrader](https://github.com/mhallsmoore/qstrader) – Event-driven backtesting engine.
-- [LumiBot](https://github.com/Lumiwealth/lumibot) - Python framework for backtesting and live trading with the same strategy code.
-- [AlphaSift](https://github.com/ZhuLinsen/alphasift) - Open-source 7-market equity screening CLI, STDIO MCP server, and verifiable T+N paper track-record engine.
+- [LumiBot](https://github.com/Lumiwealth/lumibot) — Python framework for backtesting and live trading with the same strategy code.
+- [AlphaSift](https://github.com/ZhuLinsen/alphasift) — Open-source 7-market equity screening CLI, STDIO MCP server, and verifiable T+N paper track-record engine.
 - [Pine Strategies Backtested](https://github.com/xozxro/pine-strategies-backtested) - Open Pine Script v6 strategies and indicators with 10-year SPY backtest results, including costs.
 
 ## Fintech & Payments
@@ -111,11 +117,15 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Equibles](https://equibles.com/) – Company fundamentals and filings data for US and international stocks, through a REST API, an MCP server for AI assistants, and free web pages: as-reported financial statements, SEC filings, earnings call transcripts, insider trades, 13F holdings, index constituents, and stock prices.
 - [Eulerpool](https://eulerpool.com/financial-data-api) – Financial data API for stocks, ETFs, crypto, forex, bonds, and macroeconomic datasets.
 - [Firecrawl Alexandria](https://alexandria.firecrawl.dev/categories/finance?utm_source=awesome-finance&utm_medium=integration) – Catalog of finance data providers, including SEC EDGAR filings and XBRL facts, EODHD fundamentals, and stock, crypto, and FX prices, all behind one Firecrawl API key.
+- [Signal Lab](https://signal-lab.qdt.ai) – Catalog of free finance, economics and research data sources, updated daily, listing each source's licence and whether it needs a key, with a free remote MCP server for AI assistants.
 - [Yahoo Finance](https://finance.yahoo.com/) – Market data, quotes, and financial news.
 - [Alpha Vantage](https://www.alphavantage.co/) – Free APIs for stock, forex, and crypto data.
 - [Quandl / Nasdaq Data Link](https://data.nasdaq.com/) – Financial and economic datasets.
 - [IEX Cloud](https://iexcloud.io/) – Market data APIs for developers.
 - [FRED](https://fred.stlouisfed.org/) – Federal Reserve economic and financial data.
+- [Tokyo Condo Explorer](https://tokyo-condo-explorer.japandigitalworks.workers.dev/) — Free explorer for a selected sample of historical Tokyo condominium transactions derived from Japan MLIT open data, with filters, ward-level price summaries, CSV export, and a companion Python analysis tool.
+- [SecBot](https://secbot.trade/agents) – Hosted financial data and research MCP server providing tools for querying SEC filings, insider transactions, institutional holdings, congressional trades, lobbying, FDA events, analyst ratings, economic indicators, government contracts, and market signals.
+- [AI K-Stock Data](https://aikstockdata.com) – Free, keyless Korean equity data for KOSPI, KOSDAQ and KONEX, including T+1 closing prices, DART disclosures, earnings, JSON/CSV datasets, an OpenAPI specification and a remote MCP server.
 
 ## Modeling, Analytics & Tools
 
@@ -124,6 +134,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [R Finance Packages](https://cran.r-project.org/web/views/Finance.html) – Statistical and financial modeling tools.
 - [MATLAB Finance Toolbox](https://www.mathworks.com/products/finance.html) – Quantitative finance and risk modeling tools.
 - [Power BI](https://powerbi.microsoft.com/) – Financial dashboards and reporting.
+- [Gloom](https://gloom.sh/) – Open-source financial research application for desktop, browser, and terminal, with company financials, charts, SEC filings, options analysis, market news, macroeconomic data, portfolio tracking, and extensible data-provider plugins.
 
 ## Regulation & Compliance
 
@@ -136,28 +147,32 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 ## Learning Resources
 
 ### Tutorials
+
 - [Cash Flow Lifestyle](https://cashflow.lifestyle/wiki/getting-started/) – A free browser-based exercise for practicing cash-flow, loan-payment, and investment decisions with fictional amounts.
 - [Khan Academy Finance](https://www.khanacademy.org/economics-finance-domain) – Introductory finance and investing lessons.
 - [CFA Program Curriculum](https://www.cfainstitute.org/programs/cfa/curriculum) – Comprehensive investment education.
 - [Coursera Finance Courses](https://www.coursera.org/browse/business/finance) – University-backed finance programs.
+- [Synthetic drawdown boundary tests](https://github.com/almoslim4/synthetic-drawdown-boundary-tests) – Educational fixture with synthetic equity paths and reproducible tests comparing static, end-of-day, and intraday trailing drawdown thresholds.
 
 ### Guides
+
 - [Aswath Damodaran Valuation](https://pages.stern.nyu.edu/~adamodar/) – Valuation theory and datasets.
 - [Financial Modeling Guide](https://corporatefinanceinstitute.com/resources/financial-modeling/) – Practical modeling techniques.
 - [Behavioral Finance Overview](https://www.investopedia.com/terms/b/behavioralfinance.asp) – Psychology-driven finance concepts.
 
 ### Courses
+
 - *Corporate Finance* – Capital budgeting, valuation, and financing.
 - *Investments & Portfolio Management* – Asset allocation and risk-return tradeoffs.
 - *Quantitative Finance* – Mathematical and computational finance methods.
 
 ## Related Awesome Lists
 
-- [Awesome Economics](https://github.com/brandonhimpfen/awesome-economics)
-- [Awesome Fintech](https://github.com/brandonhimpfen/awesome-fintech)
-- [Awesome Data Science](https://github.com/brandonhimpfen/awesome-data-science)
-- [Awesome APIs](https://github.com/brandonhimpfen/awesome-apis)
-- [Awesome SaaS](https://github.com/brandonhimpfen/awesome-saas)
+- [Awesome Economics](https://github.com/awelist/awesome-economics)
+- [Awesome Fintech](https://github.com/awelist/awesome-fintech)
+- [Awesome Data Science](https://github.com/awelist/awesome-data-science)
+- [Awesome APIs](https://github.com/awelist/awesome-apis)
+- [Awesome SaaS](https://github.com/awelist/awesome-saas)
 
 ## Contribute
 
@@ -167,4 +182,4 @@ Pull requests that do not adhere to the contribution guidelines may be closed.
 
 ## License
 
-[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
+[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
